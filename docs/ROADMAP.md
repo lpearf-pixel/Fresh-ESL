@@ -27,3 +27,6 @@
 
 ## R02 进展（2026-12-03）
 [顶尖专项](research/R02-ACLAS.md)：历史 LINK65 Linux 组件截图证据、SDK/CLI、LINK69 官方集成能力。顶尖与大华并行，优先索取顶尖正式 Linux SDK；授权、架构、读回、报价及实测仍未知，G0 未通过。
+
+## R03 进展（2026-12-04）
+[Linux SDK 专项](research/R03-LINUX-SDK.md)：V2.0 第三方手册明确 PLU Up/Down 与 Linux CLI/动态库，型号范围不含明确 LS6X；官方入口仍需登录。文档设计完成，正式包/架构/许可/实测阻塞，下一轮转 R04 SoluM，不关闭 G0。
