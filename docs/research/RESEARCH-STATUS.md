@@ -1,0 +1,17 @@
+# R01–R12 总研究验收清单
+2026-12-05；研究编号独立于 RISKS 风险编号。NOT_STARTED 未专项研究；IN_PROGRESS 部分研究；DOC_COMPLETE 文档方案及验收设计完成；BLOCKED 外部依赖阻塞；VERIFIED 实际证据满足全部完成条件。DOC_COMPLETE 不等于 G0/G8 通过；所有硬件均未实测。
+| 研究 | 状态 | 完成条件 | 证据/依赖/下一步 |
+|---|---|---|---|
+| R01 大华 | BLOCKED | 合法SDK、型号、写入/独立读回、报价与台架 | [R01](R01-DAHUA.md)；厂商授权及样品 |
+| R02 顶尖 | BLOCKED | 同上，型号与固件矩阵 | [R02](R02-ACLAS.md)；正式包及授权 |
+| R03 Linux | BLOCKED | CPU/ABI、合法CLI、独立读回实测 | [R03](R03-LINUX-SDK.md)；正式包，不重复登录门禁 |
+| R04 SoluM | DOC_COMPLETE | 具体板型、屏驱、固件/AP及样品验收 | [R04](R04-SOLUM.md)；样品识别及授权 |
+| R05 工位 | DOC_COMPLETE | 工位设计、成本、故障矩阵及试产验证 | [R05](R05-FLASH-STATION.md)；节拍/良率/许可待测 |
+| R06 一致性 | IN_PROGRESS | 版本、补偿、断网、结算安全及失败注入 | [架构](../ARCHITECTURE.md)；下一轮专项 |
+| R07 批量 | NOT_STARTED | 100/500设备容量、延迟、确认率与恢复 | [验收](../ACCEPTANCE.md) 初始目标；需专项 |
+| R08 功耗 | NOT_STARTED | 电池负载、刷新/休眠、环境与寿命模型 | 样品及电流数据 |
+| R09 许可 | IN_PROGRESS | 逐版本组件许可及合法商用路径 | R04 初步线索；书面授权或替代 |
+| R10 合规 | NOT_STARTED | 中国无线/计量/明码标价适用性及门禁 | 官方法规及具体型号 |
+| R11 竞品 | IN_PROGRESS | 官方功能证据、开源许可及差异化 | [参考](REFERENCES.md)；待专项核验 |
+| R12 商业 | IN_PROGRESS | 真实报价、TCO、利润敏感性及服务成本 | [成本](../COST.md)；待专项 |
+每轮更新日期、证据及状态；阻塞不停止独立研究；未获用户批准不采购、不开发、不实测。
