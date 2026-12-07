@@ -17,3 +17,6 @@ Tenant、Merchant、Product(SKU)、PriceVersion、Device、Binding、Template、
 
 ## R06 补充（2026-12-06）
 默认严格模式暂停受影响 SKU；无 POS 控制时人工签收，不保证自动拦截。金额码/重量码分别处理旧价承诺，交易快照不可改写。中心版本不能阻止无版本能力设备迟到写入，超时隔离、读回并确认无在途旧写后放行。详见 research/R06-PRICE-CONSISTENCY.md。
+
+## R07 补充（2026-12-07）
+每AP有界在途窗口、资源水位背压、商户公平调度、有限抖动退避；单设备单写入所有者，已发超时沿用R06隔离。缓存键含模板/屏型/单位/内容及租户授权，传输确认与显示核验分离。见 research/R07-BATCH-RELIABILITY.md。
