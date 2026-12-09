@@ -45,3 +45,6 @@
 
 ## R08 进展（2026-12-08）
 [功耗专项](research/R08-POWER-LIFETIME.md)：CR2450数据表、事件电荷模型、负载筛查、环境及换电成本；文档完成，未实测，下一轮R09许可。
+
+## R09 进展（2026-12-09）
+[许可专项](research/R09-COMMERCIAL-LICENSE.md)：OEPL NC、EFR32混合许可、Nordic芯片限制与实验成熟度、Bluetooth资格；原厂API优先商业调查，书面授权与独立替代并行。文档完成，商用风险未关闭；下一轮R10。
