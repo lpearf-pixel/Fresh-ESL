@@ -11,3 +11,5 @@
 - https://github.com/ggml-org/whisper.cpp — 本地语音候选。
 商用竞品研究：SoluM AIMS（设备生命周期）、汉朔 PriSmart（门店与批量）、Pricer（模板规则）、VusionCloud（跨店及临期场景）。待定位官方产品页及具体功能证据；不假定可复制专有协议。
 后续记录 URL、访问日期、版本/提交、许可证、功能证据、限制、验证结果。
+
+2026-12-12：新增 [R11 竞品专项](R11-COMPETITIVE-LANDSCAPE.md)，记录 Hanshow、Vusion、Pricer、ERPNext 官方来源及证据限制；AIMS API仍未知。
