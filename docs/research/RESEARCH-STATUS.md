@@ -1,5 +1,5 @@
 # R01–R12 总研究验收清单
-2026-12-11；研究编号独立于 RISKS 风险编号。NOT_STARTED 未专项研究；IN_PROGRESS 部分研究；DOC_COMPLETE 文档方案及验收设计完成；BLOCKED 外部依赖阻塞；VERIFIED 实际证据满足全部完成条件。DOC_COMPLETE 不等于 G0/G8 通过；所有硬件均未实测。
+2026-12-12；研究编号独立于 RISKS 风险编号。NOT_STARTED 未专项研究；IN_PROGRESS 部分研究；DOC_COMPLETE 文档方案及验收设计完成；BLOCKED 外部依赖阻塞；VERIFIED 实际证据满足全部完成条件。DOC_COMPLETE 不等于 G0/G8 通过；所有硬件均未实测。
 | 研究 | 状态 | 完成条件 | 证据/依赖/下一步 |
 |---|---|---|---|
 | R01 大华 | BLOCKED | 合法SDK、型号、写入/独立读回、报价与台架 | [R01](R01-DAHUA.md)；厂商授权及样品 |
@@ -12,6 +12,6 @@
 | R08 功耗 | DOC_COMPLETE | 电池负载、刷新/休眠、环境与寿命模型 | [R08](R08-POWER-LIFETIME.md)；2026-12-08设计完成，样品及电流数据待授权实测；下一轮R09 |
 | R09 许可 | DOC_COMPLETE | 逐版本组件许可及合法商用路径 | [R09](R09-COMMERCIAL-LICENSE.md)；2026-12-09门禁与候选路径完成，书面授权及版本审查待办；下一轮R10 |
 | R10 合规 | DOC_COMPLETE | 中国无线/计量/明码标价适用性及门禁 | [R10](R10-CHINA-COMPLIANCE.md)；2026-12-11核心门禁完成，具体型号、地方及其他义务待核验；下一轮R11 |
-| R11 竞品 | IN_PROGRESS | 官方功能证据、开源许可及差异化 | [参考](REFERENCES.md)；待专项核验 |
+| R11 竞品 | DOC_COMPLETE | 官方功能证据、开源许可及差异化 | [R11](R11-COMPETITIVE-LANDSCAPE.md)；2026-12-12对照设计完成，AIMS/API/报价及实测待核验；下一轮R12 |
 | R12 商业 | IN_PROGRESS | 真实报价、TCO、利润敏感性及服务成本 | [成本](../COST.md)；待专项 |
 每轮更新日期、证据及状态；阻塞不停止独立研究；未获用户批准不采购、不开发、不实测。
