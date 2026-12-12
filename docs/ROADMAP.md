@@ -51,3 +51,6 @@
 
 ## R10 进展（2026-12-11）
 [合规专项](research/R10-CHINA-COMPLIANCE.md)：补录12月10日接口阻塞成果，核验57号令、129号、52号公告、2025计价秤规范及56号令；核心门禁文档完成，具体型号及商业资格未确认。下一轮R11。
+
+## R11 进展（2026-12-12）
+[竞品专项](research/R11-COMPETITIVE-LANDSCAPE.md)：Hanshow/Vusion/Pricer/ERPNext公开功能对照、农贸市场P0取舍及同工况验收；AIMS具体接口未知，未实测。下一轮R12。
