@@ -54,3 +54,6 @@
 
 ## R11 进展（2026-12-12）
 [竞品专项](research/R11-COMPETITIVE-LANDSCAPE.md)：Hanshow/Vusion/Pricer/ERPNext公开功能对照、农贸市场P0取舍及同工况验收；AIMS具体接口未知，未实测。下一轮R12。
+
+## R12 进展（2026-12-13）
+[商业专项](research/R12-BUSINESS-TCO.md)：100/500/1000/5000件三/五年TCO、销售/租赁/订阅、现金流及压力测试设计完成，真实报价与服务数据未知。下一轮循环复核R01–R03新证据及R10计量过渡期，不重复登录门禁；G0/G8仍开放。
