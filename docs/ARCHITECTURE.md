@@ -20,3 +20,6 @@ Tenant、Merchant、Product(SKU)、PriceVersion、Device、Binding、Template、
 
 ## R07 补充（2026-12-07）
 每AP有界在途窗口、资源水位背压、商户公平调度、有限抖动退避；单设备单写入所有者，已发超时沿用R06隔离。缓存键含模板/屏型/单位/内容及租户授权，传输确认与显示核验分离。见 research/R07-BATCH-RELIABILITY.md。
+
+## 2026-12-16 模块化设计与低功耗同步
+见 [11 个模块与故障验收](MODULES.md)。M04 统一重试，M06 规划签到，M07 传输，M10 独占放行。
