@@ -22,3 +22,25 @@ https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/Tag_Flasher/README.
 核心 LICENSE https://github.com/OpenEPaperLink/OpenEPaperLink/blob/master/LICENSE 为非商业条款；EFR32 README 明确项目自有文件 CC BY-NC-SA 4.0，Silabs SDK 衍生文件另有许可。逐仓库、版本、依赖及治具审查；不推断 Nordic/ZBS 许可，不复制代码、固件或受限配置。取得合法商用授权或替代方案、无线及安全审核之前不收费部署。
 ## 结论
 R04 文档级兼容分类和验收设计完成；实际标签型号、固件版本组合、恢复路径及电池数据未确认，G0 未通过。下一轮 R05 研究现有治具、低成本单工位与多工位调度、非破坏检测和质量追溯，不操作硬件或开发代码。
+
+## M07 板型与存储复核 · 2026-12-16
+
+[数字改价方案](../contracts/M07-PRICE-SYNC.md) · [M07](../modules/M07.md)。以下是上游源码证据及设计预算，样品身份未知，未对用户设备刷写或测量。
+
+| 候选组合 | 已发现的能力 | 缺口和建议 |
+|---|---|---|
+| SoluM M3 2.9 英寸 BWR，nRF52811，控制器 0x15 | [板型记录](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/hal/Newton_M3_nRF52811/tagtype_db.cpp#L46-L48) 与[驱动条件](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/src/epd_driver/unissd.cpp#L199-L215) 有黑白变化快速刷新路径 | 优先比较同一整图下载下的默认与快速波形。还须核实实物、固件构建、波形布局与基站设置 |
+| M3 2.9 UC8151 等其他屏驱 | 同一尺寸有不同控制器。[界面](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/src/userinterface.cpp#L62-L104) 有本地字体绘制 | 不能沿用 0x15 结论，未证实价格字段解码或单字符协议 |
+| ZBS243 系列 UC 2.9 驱动 | [窗口寻址](https://github.com/OpenEPaperLink/Tag_FW_ZBS243/blob/5c7c1b10b8d14a8b4b6e299bf24b1fbd0bb5e0e8/zbs243_shared/board/uc-var-29.c#L361-L374) 与[文字写入](https://github.com/OpenEPaperLink/Tag_FW_ZBS243/blob/5c7c1b10b8d14a8b4b6e299bf24b1fbd0bb5e0e8/zbs243_shared/board/uc-var-29.c#L640-L661) 有窗口定位和字节对齐 | 控制器写入区域不能证明只驱动该区域像素，实际刷新电荷待测 |
+| ZBS243 SSD 变体 | [驱动字形处理](https://github.com/OpenEPaperLink/Tag_FW_ZBS243/blob/5c7c1b10b8d14a8b4b6e299bf24b1fbd0bb5e0e8/zbs243_shared/board/ssd-var.c#L545-L575) 有本地字形及倍宽路径 | 字形尺寸、字距和缺字需核验，不能据此推断兼容 M3 波形 |
+
+### 存储预算
+
+- nRF52811 的[构建配置](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/platformio.ini#L19-L27)及[链接脚本](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/nrf52811_bootloader.ld#L8-L10)划出应用 Flash 176 KiB、RAM 24 KiB。不得把 CODE_RAM 再加一次，也不能把链接区当剩余空间。
+- ZBS243 [构建配置](https://github.com/OpenEPaperLink/Tag_FW_ZBS243/blob/5c7c1b10b8d14a8b4b6e299bf24b1fbd0bb5e0e8/tag_fw/Makefile#L21-L24) 指定 XRAM 区 7424 字节。以 296×128 单色原始帧为例，两帧共 9472 字节，已超出该区 2048 字节，因此不采用双整帧常驻 XRAM 的假设。
+- 32×48、1 bit 等宽数字 10 个加小数点和空格，按整格存储共 2304 字节，只含字形。优先考虑只读存储，单位和中文保留在静态模板。实际余量须以后续获准构建的映射表、最坏栈堆峰值和掉电记录占用核实。
+- [M3 逐行比较](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/src/epd_driver/unissd.cpp#L232-L265) 的一块临时缓冲为有效行宽字节数的四倍。若行宽 128 像素即 64 字节，另有波形、图像解压、通信、栈等占用。此值不能代表固件峰值。
+
+### 样品准入表
+
+每个组合单独记录背标型号、板号、芯片、屏幕排线与控制器识别依据、颜色、固件构建、AP 版本、当前模板及实际波形。缺关键证据时仅保留原有已验证显示路径。外观、尺寸或同样使用 CR2450 均不能唯一识别控制器。现有样品未匹配，旧 AP 排空、拒旧能力与真实显示确认仍开放。
