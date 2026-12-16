@@ -12,7 +12,7 @@
 | R08 功耗 | DOC_COMPLETE | 电池负载、刷新/休眠、环境与寿命模型 | [R08](R08-POWER-LIFETIME.md)；2026-12-08设计完成，样品及电流数据待授权实测 |
 | R09 许可 | DOC_COMPLETE | 逐版本组件许可及合法商用路径 | [R09](R09-COMMERCIAL-LICENSE.md)；2026-12-09门禁与候选路径完成，书面授权及版本审查待办 |
 | R10 合规 | DOC_COMPLETE | 中国无线/计量/明码标价适用性及门禁 | [R10](R10-CHINA-COMPLIANCE.md)；2026-12-11核心门禁完成，具体型号、地方及其他义务待核验 |
-| R11 竞品 | DOC_COMPLETE | 官方功能证据、开源许可及差异化 | [R11](R11-COMPETITIVE-LANDSCAPE.md)；2026-12-12对照设计完成，AIMS/API/报价及实测待核验 |
+| R11 竞品 | DOC_COMPLETE | 官方功能证据、开源许可及差异化 | [R11](R11-COMPETITIVE-LANDSCAPE.md)；[2026-12-17 三档与商用功能对照](../contracts/M07-TIERS.md)，授权接口、报价及实测待核验 |
 | R12 商业 | DOC_COMPLETE | 真实报价、TCO、利润敏感性及服务成本 | [R12](R12-BUSINESS-TCO.md)；2026-12-13模型与验收设计完成，真实报价、回款及服务数据待办 |
 
 每轮更新日期、证据及状态；阻塞不停止独立研究；未获用户批准不采购、不开发、不实测。
