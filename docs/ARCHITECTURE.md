@@ -23,3 +23,7 @@ Tenant、Merchant、Product(SKU)、PriceVersion、Device、Binding、Template、
 
 ## 2026-12-16 模块化设计与低功耗同步
 见 [11 个模块与故障验收](MODULES.md)。M04 统一重试，M06 规划签到，M07 传输，M10 独占放行。
+
+## 全模块自研替换约束
+
+上述框架均为候选。所有外部项目遵循[自研替换矩阵](REPLACEMENTS.md)，所有业务操作走系统自有契约。先定义不依赖外部项目的验收样本，再选择实现。

@@ -13,6 +13,7 @@
 ## 文档导航
 - [协作规则](AGENTS.md)
 - [方案 C 架构](docs/ARCHITECTURE.md)
+- [全模块自研替换矩阵](docs/REPLACEMENTS.md)
 - [验收标准](docs/ACCEPTANCE.md)
 - [风险台账](docs/RISKS.md)
 - [成本预算](docs/COST.md)

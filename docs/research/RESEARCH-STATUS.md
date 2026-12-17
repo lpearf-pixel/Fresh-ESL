@@ -10,7 +10,7 @@
 | R06 一致性 | DOC_COMPLETE | 版本、补偿、断网、结算安全及失败注入 | [R06](R06-PRICE-CONSISTENCY.md)；模拟及真实设备待批准，下一轮 R07 |
 | R07 批量 | DOC_COMPLETE | 100/500设备容量、延迟、确认率与恢复 | [R07](R07-BATCH-RELIABILITY.md)；[单主控](../contracts/M07-C6-POE.md)及[中配恢复](../contracts/M07-STANDARD.md)、[选主与追赶](../contracts/M07-COORDINATION.md)、[2026-12-17 门店自治](../contracts/M07-LOCAL.md)，待授权实测 |
 | R08 功耗 | DOC_COMPLETE | 电池负载、刷新/休眠、环境与寿命模型 | [R08](R08-POWER-LIFETIME.md)；[M3 唤醒](../contracts/M07-WAKE.md)及[2026-12-17 同步监听](../contracts/M07-PAWR.md)，样品及电流数据待授权实测 |
-| R09 许可 | DOC_COMPLETE | 逐版本组件许可及合法商用路径 | [R09](R09-COMMERCIAL-LICENSE.md)；2026-12-09门禁与候选路径完成，书面授权及版本审查待办 |
+| R09 许可 | DOC_COMPLETE | 逐版本组件许可及合法商用路径 | [R09](R09-COMMERCIAL-LICENSE.md)；[2026-12-17 自研替换矩阵](../REPLACEMENTS.md)，书面授权、版本及独立替换待核 |
 | R10 合规 | DOC_COMPLETE | 中国无线/计量/明码标价适用性及门禁 | [R10](R10-CHINA-COMPLIANCE.md)；2026-12-11核心门禁完成，具体型号、地方及其他义务待核验 |
 | R11 竞品 | DOC_COMPLETE | 官方功能证据、开源许可及差异化 | [R11](R11-COMPETITIVE-LANDSCAPE.md)；[2026-12-17 三档与商用功能对照](../contracts/M07-TIERS.md)，授权接口、报价及实测待核验 |
 | R12 商业 | DOC_COMPLETE | 真实报价、TCO、利润敏感性及服务成本 | [R12](R12-BUSINESS-TCO.md)；2026-12-13模型与验收设计完成，真实报价、回款及服务数据待办 |
