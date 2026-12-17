@@ -5,7 +5,7 @@
 | R01 大华 | BLOCKED | 合法SDK、型号、写入/独立读回、报价与台架 | [R01](R01-DAHUA.md)；厂商授权及样品 |
 | R02 顶尖 | BLOCKED | 同上，型号与固件矩阵 | [R02](R02-ACLAS.md)；正式包及授权 |
 | R03 Linux | BLOCKED | CPU/ABI、合法CLI、独立读回实测 | [R03](R03-LINUX-SDK.md)；正式包，不重复登录门禁 |
-| R04 SoluM | DOC_COMPLETE | 具体板型、屏驱、固件/AP及样品验收 | [R04](R04-SOLUM.md)；[2026-12-17 逐签拒旧和屏显](../contracts/M07-TAG-COMMIT.md)，[M3 签到与存储](../contracts/M07-TAG-REPORT.md)，[双路线复用](../contracts/M07-RADIO.md)，板型、授权及实测待核 |
+| R04 SoluM | DOC_COMPLETE | 具体板型、屏驱、固件/AP及样品验收 | [R04](R04-SOLUM.md)；[2026-12-17 逐签拒旧和屏显](../contracts/M07-TAG-COMMIT.md)，[M3 签到与存储](../contracts/M07-TAG-REPORT.md)，[双路线复用](../contracts/M07-RADIO.md)、[维护核屏](../contracts/M07-MAINTENANCE-VERIFY.md)，板型、授权及实测待核 |
 | R05 工位 | DOC_COMPLETE | 工位设计、成本、故障矩阵及试产验证 | [R05](R05-FLASH-STATION.md)；节拍/良率/许可待测 |
 | R06 一致性 | DOC_COMPLETE | 版本、补偿、断网、结算安全及失败注入 | [R06](R06-PRICE-CONSISTENCY.md)；模拟及真实设备待批准，下一轮 R07 |
 | R07 批量 | DOC_COMPLETE | 100/500设备容量、延迟、确认率与恢复 | [R07](R07-BATCH-RELIABILITY.md)；[单主控](../contracts/M07-C6-POE.md)及[中配恢复](../contracts/M07-STANDARD.md)、[选主与追赶](../contracts/M07-COORDINATION.md)、[门店自治](../contracts/M07-LOCAL.md)及[2026-12-17 批量认领](../contracts/M07-ONBOARD.md)及[营业中扩容](../contracts/M07-ADMISSION.md)、[换站恢复](../contracts/M07-RETIRE.md)、[分区接管](../contracts/M07-FAILOVER.md)、[百签挑战](../contracts/M07-FAST-FAILOVER.md)，待授权实测 |
