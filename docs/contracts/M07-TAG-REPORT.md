@@ -51,3 +51,11 @@
 | X115 G5 | 同板同温同信号、相同改价轨迹，对照四条回传路径及 30/120 秒策略 | 分列每日电荷、每次报告额外帧和唤醒、擦除次数、批准至可见及至核验 P95/P99、超期与缺证率 |
 
 先排除错价、串签、假确认，再在相同时限和核验标准下比较电耗。无法通过逐签去重或可靠恢复的组合退回兼容路径，暂停实验能力。以上均未执行。
+
+## 2026-12-17 存储边界与构建复核
+
+[M3 配置](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/src/syncedproto.cpp#L16-L34) 将图像起点与固件暂存起点均设为 0，设置预留 4096 字节。[设置地址](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/src/settings.cpp#L24-L26) 在末扇区，[扇区大小](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/include/eeprom.h#L7-L8) 为 4096 字节。[共享库槽数计算](https://github.com/OpenEPaperLink/Shared_Tag_CPP_Libraries/blob/e2ccf5b7df979917f8e39a0743d9655cb09c5bec/oepl-protocol.cpp#L413-L433) 从容量中扣除设置预留后计算图像槽。[旧芯片识别分支](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/src/eeprom.cpp#L175-L191) 有 64 KiB 和 512 KiB 两种容量示例，未确认实物。
+
+上文双区合计 8 KiB 不能直接使用末尾两个扇区。若新增独立双区并保留现有设置，仅这三项共占 12 KiB，两个示例分别最多剩 52 和 500 KiB，未扣升级暂存、元数据及对齐。需复核升级时写入和擦除范围，覆盖全部活跃路径，无法隔离则禁用本地持久拒旧承诺。X113 增测末图槽满写及升级中断后记录完整性。
+
+[子模块声明](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/.gitmodules) 指向独立协议定义及共享库。[当前 M3 入口](https://github.com/OpenEPaperLink/Tag_FW_nRF52811/blob/0f2452f90173524b6bb94d4c06f09bc7971e174b/tag_fw/src/main.cpp#L194-L204) 仅见条件示例调用，本次未定位其返回版本生成实现。上文跨签漏报仍为条件反例，须从实际构建锁定子模块提交、开关和生成方式后再判定。[休眠及窗口复核](M07-WAKE.md)。
