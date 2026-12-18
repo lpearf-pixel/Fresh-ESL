@@ -196,3 +196,16 @@ C 路线 15 万票用纸 3000 元，新增约 83.33 人时折 2500 元，首年�
 ## [采集可靠性 X223–X227](contracts/M08-RESILIENCE.md)
 
 百元有线版按原良率与费用，存储及新增保护合计上限 7.08 元，待同批量询价和掉电验证。
+
+## [离线采集 X228–X232](contracts/M08-OFFLINE.md)
+
+2026-12-18 公开分销参考，约百台规模。美元按 7 元作敏感性假设，不代表实时汇率。不同平台、阶梯与库存，不作为国内批量报价。
+
+| 候选 | 公开美元单价 | 用途 |
+|---|---:|---|
+| [W25Q64JVSSIQ](https://www.digikey.com/en/products/detail/winbond-electronics/W25Q64JVSSIQ/5803992) | 90+ 3.58333 | 独立 8 MiB 日志 |
+| [FM25V02A-DG](https://www.digikey.com/en/products/detail/infineon-technologies/FM25V02A-DG/5210537) | 81+ 9.01728 | 可选 32 KiB 前置日志 |
+| [EEUFR0J472](https://www.lcsc.com/product-detail/C407864.html) | 100+ 0.5749 | 4700 µF，页面缺货，仅参考价 |
+| [TLV803EA43DBZR](https://www.lcsc.com/product-detail/C2864501.html) | 100+ 0.4054 | 上游电压检测成本参照，供电阈值与预警连接待验 |
+
+从 78.92 元扣掉旧存储目标 5 元，再加上述候选。沿用 90% 良率和 10 元费用，NOR 加检测及四颗电容约 141.04 元出厂，NOR 加 FRAM、检测及一颗电容约 197.76 元。仅作两组试验预算，备电能力不等价。未加新增隔离、限流、板面积、装配、税运与复测，不能作为交付价。现有样本无法支撑百元承诺。下一轮比较国内同规格替代、已有授权主机、单秤串口版的完整费用。
