@@ -2,8 +2,8 @@
 当前优先级见[路线图](../ROADMAP.md)。研究编号独立于 RISKS 风险编号。NOT_STARTED 未专项研究；IN_PROGRESS 部分研究；DOC_COMPLETE 文档方案及验收设计完成；BLOCKED 外部依赖阻塞；VERIFIED 实际证据满足全部完成条件。DOC_COMPLETE 不等于 G0/G8 通过；所有硬件均未实测。
 | 研究 | 状态 | 完成条件 | 证据/依赖/下一步 |
 |---|---|---|---|
-| R01 大华 | BLOCKED | 合法SDK、型号、写入/独立读回、报价与台架 | [R01](R01-DAHUA.md)；厂商授权及样品，核[管理端导出与原票身份](../contracts/M08-OFFLINE.md) |
-| R02 顶尖 | BLOCKED | 同上，型号与固件矩阵 | [R02](R02-ACLAS.md)；正式包及授权，核[LINK69 重读边界](../contracts/M08-OFFLINE.md) |
+| R01 大华 | BLOCKED | 合法SDK、型号、写入/独立读回、报价与台架 | [R01](R01-DAHUA.md)；厂商授权及样品，核[TM-F6（8）订单号生成时点](../contracts/M08-TAKEOVER.md) |
+| R02 顶尖 | BLOCKED | 同上，型号与固件矩阵 | [R02](R02-ACLAS.md)；正式包及授权，核[LINK69 重读及原票映射](../contracts/M08-TAKEOVER.md) |
 | R03 Linux | BLOCKED | CPU/ABI、合法CLI、独立读回实测 | [R03](R03-LINUX-SDK.md)、[终端分流](../contracts/M08-COLLECTOR.md)；正式包，不重复登录门禁 |
 | R04 SoluM | DOC_COMPLETE | 具体板型、屏驱、固件/AP及样品验收 | [R04](R04-SOLUM.md)；[2026-12-17 逐签拒旧和屏显](../contracts/M07-TAG-COMMIT.md)，[M3 签到与存储](../contracts/M07-TAG-REPORT.md)，[双路线复用](../contracts/M07-RADIO.md)、[维护核屏](../contracts/M07-MAINTENANCE-VERIFY.md)，板型、授权及实测待核 |
 | R05 工位 | DOC_COMPLETE | 工位设计、成本、故障矩阵及试产验证 | [R05](R05-FLASH-STATION.md)；节拍/良率/许可待测 |
