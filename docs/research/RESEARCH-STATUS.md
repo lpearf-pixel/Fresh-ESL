@@ -4,7 +4,7 @@
 |---|---|---|---|
 | R01 大华 | BLOCKED | 合法SDK、型号、写入/独立读回、报价与台架 | [R01](R01-DAHUA.md)；厂商授权及样品 |
 | R02 顶尖 | BLOCKED | 同上，型号与固件矩阵 | [R02](R02-ACLAS.md)；正式包及授权 |
-| R03 Linux | BLOCKED | CPU/ABI、合法CLI、独立读回实测 | [R03](R03-LINUX-SDK.md)；正式包，不重复登录门禁 |
+| R03 Linux | BLOCKED | CPU/ABI、合法CLI、独立读回实测 | [R03](R03-LINUX-SDK.md)、[终端分流](../contracts/M08-COLLECTOR.md)；正式包，不重复登录门禁 |
 | R04 SoluM | DOC_COMPLETE | 具体板型、屏驱、固件/AP及样品验收 | [R04](R04-SOLUM.md)；[2026-12-17 逐签拒旧和屏显](../contracts/M07-TAG-COMMIT.md)，[M3 签到与存储](../contracts/M07-TAG-REPORT.md)，[双路线复用](../contracts/M07-RADIO.md)、[维护核屏](../contracts/M07-MAINTENANCE-VERIFY.md)，板型、授权及实测待核 |
 | R05 工位 | DOC_COMPLETE | 工位设计、成本、故障矩阵及试产验证 | [R05](R05-FLASH-STATION.md)；节拍/良率/许可待测 |
 | R06 一致性 | DOC_COMPLETE | 版本、补偿、断网、结算安全及失败注入 | [R06](R06-PRICE-CONSISTENCY.md)；[核验调度](../contracts/M10-QUEUE.md)、[秤端实价与离线结算](../contracts/M08-SETTLEMENT.md)、[在途称重票](../contracts/M09-TICKET.md)，模拟及真实设备待批准 |
