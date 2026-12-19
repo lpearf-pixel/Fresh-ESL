@@ -17,7 +17,7 @@ G0 研究与文档阶段。阶段变更需人工批准。研究状态见[总表]
 ## 当前优先级
 
 1. R01–R03 核实大华、顶尖逐型号证书、合法接口、独立读回和 Linux 架构。缺少新证据时保留阻塞原因，继续第 2 项。
-2. [M06 同步策略](modules/M06.md) 联合 R04、R07、R08，优先[固定站定时调价 X257–X261](contracts/M07-STORE-SCHEDULE.md)。结合[500 签故障回放 X262–X266](contracts/M07-CUTOVER-500.md)，对照[备用站旁听与首批移交 X267–X271](contracts/M07-STANDBY-RX.md)。衔接[有线预警与货位覆盖 X272–X276](contracts/M07-WIRED-GUARD.md)，下一轮核整台 PoE 交换机失效时多站并发移交、控制中心可用性与分批复售成本。
+2. [M06 同步策略](modules/M06.md) 联合 R04、R07、R08，优先[固定站定时调价 X257–X261](contracts/M07-STORE-SCHEDULE.md)。结合[500 签故障回放 X262–X266](contracts/M07-CUTOVER-500.md)，对照[备用站旁听与首批移交 X267–X271](contracts/M07-STANDBY-RX.md)。衔接[有线预警与货位覆盖 X272–X276](contracts/M07-WIRED-GUARD.md)，衔接[整店故障恢复 X277–X281](contracts/M07-STORE-RECOVERY.md)，下一轮核三路供电与八站覆盖、冷启动失步重同步、复售人员瓶颈与恢复点验证。
 3. [固定采集终端](contracts/M08-COLLECTOR.md)与[主备接管](contracts/M08-TAKEOVER.md)。核逐型号原票、单秤冷启动、授权主机只读导入、16 MiB 器件掉电与四秤共因故障。保留[自研无线](contracts/M07-RADIO.md)与独立兼容路径，按[替换矩阵](REPLACEMENTS.md)验收。
 4. 比较人工、半自动、全自动流程，验证同码双摊隔离设计，再做 100/500 签压力场景及旧秤复用成本对照。
 
